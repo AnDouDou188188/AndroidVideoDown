@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_bg">#F5F6FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_bg_soft">#F6F7FB</color>
+    <color name="text_primary">#17191F</color>
+    <color name="text_secondary">#7C828D</color>
+    <color name="text_tertiary">#A9AFBA</color>
+    <color name="brand">#4D5BFF</color>
+    <color name="brand_soft">#EDEFFF</color>
+    <color name="divider">#EDEEF3</color>
+    <color name="error">#FF3B30</color>
+    <color name="error_bg">#FFF0EF</color>
+    <color name="mask">#0D000000</color>
+</resources>
